@@ -1,0 +1,14 @@
+# Build output
+/blackjack
+/tests/run_tests
+build/
+*.exe
+*.o
+*.obj
+
+# Editors and OS files
+.vscode/
+.idea/
+.vs/
+.DS_Store
+Thumbs.db
